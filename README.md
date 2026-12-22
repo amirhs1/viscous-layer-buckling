@@ -4,6 +4,11 @@
 [![Tests](https://github.com/amirhs1/viscous-layer-buckling/actions/workflows/tests.yml/badge.svg)](https://github.com/amirhs1/viscous-layer-buckling/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24227730.svg)](https://doi.org/10.5281/zenodo.24227730)
 
+Viscous Layer Buckling is an open-source C++ and gnuplot toolkit for measuring and
+visualizing how a floating viscous layer deforms under compression. It tracks the layer's
+shape in experimental videos and uses amplitude and curvature to identify the transition
+from thickening to buckling and, when the layer oscillates, estimate the period.
+
 This repository holds the analysis code from an MSc thesis in physics
 (Institute for Advanced Studies in Basic Sciences, IASBS, Zanjan, 2014–2017).
 
