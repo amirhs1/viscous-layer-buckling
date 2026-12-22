@@ -2,11 +2,14 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
 title: "Buckling of a floating viscous layer: MSc analysis code"
 abstract: >-
-  Analysis code from an MSc thesis on the compression of a
-  thin viscous layer floating on a liquid substrate in a rectangular geometry.
-  An OpenCV pipeline extracts amplitude and curvature time series from video
-  of the layer, and gnuplot scripts reproduce the thesis figures, including
-  the thicken-to-buckle transition.
+  Viscous Layer Buckling is an open-source C++ and gnuplot
+  toolkit for measuring and visualizing how a floating
+  viscous layer deforms under compression. It tracks the
+  layer's shape in experimental videos and uses amplitude
+  and curvature to identify the transition from thickening
+  to buckling and, when the layer oscillates, estimate the
+  period. It is the analysis code from an MSc thesis in
+  physics.
 type: software
 version: "1.0.1"
 date-released: 2026-11-14
